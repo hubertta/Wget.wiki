@@ -1,5 +1,8 @@
 Welcome to the Wget wiki!
 
+This project is about adding two performance enhancements to wget: conditional
+GET requests and TCP Fast Open.
+
 ### Useful links
 * http date format: http://www.w3.org/Protocols/rfc2616/rfc2616-sec14.html
 * if-modified-since and other conditionals field: https://tools.ietf.org/html/rfc7232#page-16
