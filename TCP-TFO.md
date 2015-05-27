@@ -1,1 +1,2 @@
+Here you can see the idea behind TCP TFO. In the first SYN segment, TFO cookie request is included. Server responds with the cookie. Consecutive TCP SYN segments are sent together with HTTP requests.
 ![](http://s7.postimg.org/fbfhlq6aj/tcp_tfo.png)
