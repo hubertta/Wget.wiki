@@ -13,6 +13,7 @@ Public version of GSoC proposal: http://pliki.h.trsk.org/gsoc/wget_public.pdf
 * metalink over http http://tools.ietf.org/html/rfc6249#section-4
 * metalink4 files: http://curl.haxx.se/download.html
 * metalink over http files: https://download.gnome.org/apps/3.0/3.0.0/sources/
+* autohell autobook https://www.sourceware.org/autobook/autobook/autobook_toc.html
 
 ### Interesting test cases
 * Make sure that content disposition disables condget (or other way around)
