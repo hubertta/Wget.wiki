@@ -11,6 +11,7 @@ Public version of GSoC proposal: http://pliki.h.trsk.org/gsoc/wget_public.pdf
 * tcp fast open: https://tools.ietf.org/html/rfc7413
 * http://git.kernel.org/cgit/linux/kernel/git/torvalds/linux.git/commit/?id=1046716368979dee857a2b8a91c4a8833f21b9cb
 * metalink over http http://tools.ietf.org/html/rfc6249#section-4
+* metalink4 files: http://curl.haxx.se/download.html
 
 ### Interesting test cases
 * Make sure that content disposition disables condget (or other way around)
